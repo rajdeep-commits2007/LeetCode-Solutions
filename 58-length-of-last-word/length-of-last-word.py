@@ -1,9 +1,5 @@
-class Solution(object):
-    def lengthOfLastWord(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
+class Solution:
+    def lengthOfLastWord(self, s: str) -> int:
         i = len(s) - 1
         length = 0
         while i >= 0 and s[i] == ' ':
