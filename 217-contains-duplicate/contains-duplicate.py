@@ -1,9 +1,5 @@
-class Solution(object):
-    def containsDuplicate(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: bool
-        """
+class Solution:
+    def containsDuplicate(self, nums: list[int]) -> bool:
         s = set()
         for x in nums:
             if x not in s:
@@ -11,4 +7,5 @@ class Solution(object):
             else:
                 return True
         return False
+        
         
